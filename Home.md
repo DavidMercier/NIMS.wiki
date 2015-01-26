@@ -1,4 +1,4 @@
-NIMS
+![](http://nims.readthedocs.org/en/latest/_images/nanoind-data-analysis.png)
 =====
 This Matlab toolbox has been developed to plot and to analyze (nano)indentation data (with conical indenters).
 Please, have a look to the full documentation here: http://nims.readthedocs.org/en/latest/
