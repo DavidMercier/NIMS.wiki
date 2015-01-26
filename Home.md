@@ -32,7 +32,9 @@ http://www.mattech-journal.org/articles/mattech/abs/2011/02/mt110025/mt110025.ht
 Acknowledgements
 ----------------
 The author is grateful to V. Mandrillon from CEA Grenoble and to M. Verdier from SIMaP.
+
 CEA: http://www.cea.fr/le-cea/les-centres-cea/grenoble
+
 SIMaP: http://simap.grenoble-inp.fr
 
 Keywords
