@@ -27,6 +27,7 @@ Reference paper
 ----------------
 "Young’s modulus measurement of a thin film from experimental nanoindentation performed on multilayer systems"
 D. Mercier et al., Matériaux & Techniques (2011) - 99(11)
+
 http://www.mattech-journal.org/articles/mattech/abs/2011/02/mt110025/mt110025.html
 
 Acknowledgements
@@ -39,7 +40,7 @@ SIMaP: http://simap.grenoble-inp.fr
 
 Keywords
 --------
-Matlab Toolbox; Graphical User Interface; Nanoindentation; Young’s modulus; thin film; multilayer system; analytical model; finite element modelling
+Matlab toolbox; nanoindentation ; conical indenter; Young’s modulus ; hardness ; thin film ; multilayer system ; analytical model ; python script ; finite element modelling.
 
 Links
 -----
