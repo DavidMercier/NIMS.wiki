@@ -1,5 +1,3 @@
-![](http://nims.readthedocs.org/en/latest/_images/nanoind-data-analysis.png)
-=====
 This Matlab toolbox has been developed to plot and to analyze (nano)indentation data (with conical indenters).
 Please, have a look to the full documentation here: http://nims.readthedocs.org/en/latest/
 
@@ -22,6 +20,13 @@ Author
 Written by D. Mercier [1].
 
 [1] Max-Planck-Institut für Eisenforschung, 40237 Düsseldorf, Germany (http://www.mpie.de/)
+
+How to cite NIMS in your paper ?
+------------------------------------
+
+.. image::
+   https://zenodo.org/badge/5888/DavidMercier/NIMS.svg
+   :target: http://dx.doi.org/10.5281/zenodo.14610
 
 Reference paper
 ----------------
