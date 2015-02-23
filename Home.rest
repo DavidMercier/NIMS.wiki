@@ -7,13 +7,13 @@ You can start the launcher by typing "demo" at the Matlab command prompt.
 
 Features
 --------
-This Matlab toolbox has been developed to : 
+This Matlab toolbox has been developed to :
 - Plot and Analyze nanoindentation dataset; 
 - Coefficient of the power law fit of the load-displacement curve; 
 - Energy of the loading (area below the load-displacement curve); 
 - Young's modulus and Hardness of bulk materials; 
 - Young's modulus of thin films on a substrate (for a bilayer or a multilayer sample (3 layers on a substrate)); 
-- Generate Python script for FEM simulation of indentation test on multilayer sample with Abaqus.
+- Generate Python script for FEM simulation of indentation test on multilayer sample with ABAQUS6.12.
 
 Author
 ------
@@ -45,7 +45,7 @@ SIMaP: http://simap.grenoble-inp.fr
 
 Keywords
 --------
-Matlab toolbox; nanoindentation ; conical indenter; Young’s modulus ; hardness ; thin film ; multilayer system ; analytical model ; python script ; finite element modelling.
+Matlab toolbox; nanoindentation ; conical indenter ; Young’s modulus ; hardness ; thin film ; multilayer system ; analytical model ; python script ; finite element modelling.
 
 Links
 -----
