@@ -11,23 +11,24 @@ Features
 --------
 This Matlab toolbox has been developed to :
 
-- Plot and Analyze nanoindentation dataset;
+- Plot and Analyze nanoindentation dataset with standard deviation ;
 
-- Coefficient of the power law fit of the load-displacement curve;
+- Coefficient of the power law fit of the load-displacement curve ;
 
-- Energy of the loading (area below the load-displacement curve);
+- Energy of the loading (area below the load-displacement curve) ;
 
-- Young's modulus and Hardness of bulk materials;
+- Plot of the Stiffness and the Load/Stiffness² evolution ;
 
-- Young's modulus of a thin film on a substrate or on a multilayer sample (3 layers on a substrate));
+- Young's modulus and Hardness of bulk materials ;
 
-- Generate Python script for FEM simulation of indentation test on bulk or multilayer sample with ABAQUS 6.12 to ABAQUS 6.14.
+- Young's modulus and Hardness of a thin film on a substrate or on a multilayer sample (3 layers on a substrate) ;
+
+- Generation of a Python script for FEM simulation of indentation test on bulk or multilayer sample with ABAQUS 6.12 to ABAQUS 6.14.
 
 Author
 ------
-Written by D. Mercier [1].
+Written by D. Mercier (david9684@gmail.com).
 
-[1] Max-Planck-Institut für Eisenforschung, 40237 Düsseldorf, Germany (http://www.mpie.de/)
 
 How to cite NIMS in your papers ?
 ------------------------------------
@@ -39,17 +40,21 @@ How to cite NIMS in your papers ?
 Reference papers
 ------------------
 
-* `Mercier D. et al., "Young's modulus measurement of a thin film from experimental nanoindentation performed on multilayer systems" (2010). <http://dx.doi.org/10.1051/mattech/2011029>`_
+* `Mercier D. et al., "Young's modulus measurement of a thin film from experimental nanoindentation performed on multilayer systems" (2010). <https://doi.org/10.1051/mattech/2011029>`_
 
-* `Mercier D., "Behaviour laws of materials used in electrical contacts for « flip chip » technologies" (2013). <http://www.theses.fr/2013GRENI083>`_
+* `Mercier D., "Behaviour laws of materials used in electrical contacts for « flip chip » technologies.", PhD thesis (2013) <https://tel.archives-ouvertes.fr/tel-01127940>`_
+
+* `Mercier D., "Behaviour laws of materials used in electrical contacts for « flip chip » technologies." PhD defense (2013). <https://doi.org/10.5281/zenodo.11753>`_
+
+* `Mercier D. et al., "Investigation of the fracture of very thin amorphous alumina film during spherical nanoindentation" (2017). <https://doi.org/10.1016/j.tsf.2017.07.040>`_
 
 Acknowledgements
 ----------------
-The author is grateful to `Dr. V. Mandrillon <https://www.researchgate.net/profile/Vincent_Mandrillon>`_ from (`CEA <http://www.cea.fr/le-cea/les-centres-cea/grenoble>`_, France (Grenoble))
-and to Dr. M. Verdier from (`SIMaP <http://simap.grenoble-inp.fr>`_, France (Grenoble)), for long discussions and many advices about nanoindentation.
+I acknowledge `Dr. V. Mandrillon <https://www.researchgate.net/profile/Vincent_Mandrillon>`_ from (`CEA <http://www.cea.fr/le-cea/les-centres-cea/grenoble>`_, France (Grenoble))
+and to `Dr. M. Verdier <Marc.Verdier@simap.grenoble-inp.fr>`_ from (`SIMaP <http://simap.grenoble-inp.fr>`_, France (Grenoble)), for long discussions and many advices about nanoindentation.
 
-The author is grateful to `Dr. Igor Zlotnikov <https://www.researchgate.net/profile/Igor_Zlotnikov>`_ 
-(`Max Planck Institute of Colloids and Interfaces <http://www.mpikg.mpg.de/>`_, Germany (Potsdam)), for providing example files.
+I am grateful to `Dr. Igor Zlotnikov <https://www.researchgate.net/profile/Igor_Zlotnikov>`_ 
+(`Max Planck Institute of Colloids and Interfaces <http://www.mpikg.mpg.de/>`_, Germany (Potsdam)), for providing Hysitron example files.
 
 Keywords
 --------
@@ -58,7 +63,7 @@ Matlab Toolbox ; Graphical User Interface ; Nanoindentation ; Young's modulus ; 
 Screenshot
 -------------
 
-.. figure:: http://nims.readthedocs.org/en/latest/_images/GUI_Main_Window_Efilm_curve.png
+.. figure:: ./doc/_pictures/GUI_Main_Window_Esample_curve.png
    :scale: 40 %
    :align: center
    
